@@ -1,0 +1,394 @@
+[
+ {
+  "name": "Sinner Yi Sang",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Yi Sang: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Faust",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Faust: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Don Quixote",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Don Quixote: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Ryoshu",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Ryoshu: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Meursault",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Meursault: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Hong Lu",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Hong Lu: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Heathcliff",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Heathcliff: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Ishmael",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Ishmael: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Rodion",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Rodion: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Sinclair",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Sinclair: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Outis",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Outis: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Gregor",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Gregor: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Sinner Dante",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 44,
+  "cost": 0,
+  "requiredTech": "Rifling",
+  "uniqueTo": "Limbus Company",
+  "uniques": [
+   "Limited to [1] per Civilization"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Dante: tội nhân của Limbus Company. Sức mạnh = 1.3 × Rifleman (34), miễn phí, tối đa 1."
+   }
+  ]
+ },
+ {
+  "name": "Tamed Abnormality",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 40,
+  "cost": 120,
+  "requiredTech": "Abnormality Research",
+  "requiredResource": "Abnormality Ore",
+  "uniqueTo": "L Corp",
+  "uniques": [
+   "[+15]% Strength <for [All] units> <vs [Military] units>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Abnormality đã bị thu phục, chiến đấu cho L Corp. Cần Quặng Abnormality."
+   }
+  ]
+ },
+ {
+  "name": "Bug Person",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 30,
+  "cost": 90,
+  "requiredTech": "Abnormality Research",
+  "uniqueTo": "K Corp",
+  "uniques": [
+   "Can only be built <in cities with a [K Corp Experiment Lab]>"
+  ]
+ },
+ {
+  "name": "Cockroach Emperor",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 90,
+  "cost": 350,
+  "requiredTech": "Abnormality Research",
+  "uniqueTo": "K Corp",
+  "uniques": [
+   "Limited to [1] per Civilization",
+   "Can only be built <in cities with a [K Corp Experiment Lab]>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Chỉ số gấp 3 lần Bug Person. Hãy sản xuất 20 Bug Person trước khi tạo Hoàng đế."
+   }
+  ]
+ },
+ {
+  "name": "Fly Prince",
+  "unitType": "Ranged",
+  "movement": 2,
+  "strength": 30,
+  "rangedStrength": 120,
+  "range": 1,
+  "cost": 300,
+  "requiredTech": "Abnormality Research",
+  "uniqueTo": "K Corp",
+  "uniques": [
+   "[1] additional attacks per turn",
+   "[+100]% Strength <when defending>",
+   "Can only be built <in cities with a [K Corp Experiment Lab]>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Tấn công gấp 4 lần Bug Person, tấn công 2 lần/lượt, đánh tầm gần không bị phản đòn."
+   }
+  ]
+ },
+ {
+  "name": "Student of the Ring",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 24,
+  "cost": 75,
+  "requiredTech": "Gunpowder",
+  "replaces": "Musketman",
+  "uniqueTo": "The Ring",
+  "uniques": [
+   "Gain [20] [Culture] <upon defeating a [Military] unit>"
+  ],
+  "obsoleteTech": "Rifling",
+  "upgradesTo": "Rifleman"
+ },
+ {
+  "name": "Messenger",
+  "unitType": "Scout",
+  "movement": 4,
+  "strength": 5,
+  "cost": 30,
+  "replaces": "Scout",
+  "uniqueTo": "The Pinky",
+  "uniques": [
+   "[+2] Sight"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Liên lạc viên của The Pinky: nhìn xa, đi xa."
+   }
+  ],
+  "requiredTech": "Agriculture",
+  "obsoleteTech": "Scientific Theory",
+  "promotions": [
+   "Ignore terrain cost"
+  ]
+ },
+ {
+  "name": "Thumb Capo",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 30,
+  "cost": 110,
+  "requiredTech": "Civil Service",
+  "uniqueTo": "The Thumb",
+  "uniques": [
+   "[+15]% Strength bonus for [Military] units within [2] tiles"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Tướng quân của The Thumb: có thể tự chiến đấu, buff quân quanh nó."
+   }
+  ]
+ },
+ {
+  "name": "Backstreet Thug",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 8,
+  "cost": 20,
+  "replaces": "Warrior",
+  "uniqueTo": "Barbarians",
+  "requiredTech": "Agriculture",
+  "obsoleteTech": "Metal Casting",
+  "upgradesTo": "Swordsman"
+ },
+ {
+  "name": "Distorted Fixer",
+  "unitType": "Melee",
+  "movement": 2,
+  "strength": 15,
+  "cost": 40,
+  "requiredTech": "Bronze Working",
+  "replaces": "Spearman",
+  "uniqueTo": "Barbarians",
+  "obsoleteTech": "Civil Service",
+  "upgradesTo": "Pikeman"
+ },
+ {
+  "name": "Wild Abnormality",
+  "unitType": "Melee",
+  "movement": 3,
+  "strength": 18,
+  "cost": 60,
+  "requiredTech": "Horseback Riding",
+  "replaces": "Horseman",
+  "uniqueTo": "Barbarians",
+  "obsoleteTech": "Chivalry",
+  "upgradesTo": "Knight"
+ },
+ {
+  "name": "Nightmare Abnormality",
+  "unitType": "Melee",
+  "movement": 3,
+  "strength": 32,
+  "cost": 120,
+  "requiredTech": "Chivalry",
+  "replaces": "Knight",
+  "uniqueTo": "Barbarians",
+  "obsoleteTech": "Military Science",
+  "upgradesTo": "Cavalry"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "columnNumber": 7,
+  "era": "Renaissance era",
+  "techCost": 780,
+  "buildingCost": 200,
+  "wonderCost": 500,
+  "techs": [
+   {
+    "name": "Archival Science",
+    "row": 11,
+    "prerequisites": [
+     "Education"
+    ],
+    "quote": "Sách là tri thức, tri thức là quyền lực."
+   }
+  ]
+ },
+ {
+  "columnNumber": 8,
+  "era": "Renaissance era",
+  "techCost": 1150,
+  "buildingCost": 250,
+  "wonderCost": 625,
+  "techs": [
+   {
+    "name": "Fixer Contracts",
+    "row": 11,
+    "prerequisites": [
+     "Banking"
+    ],
+    "quote": "Hợp đồng Fixer: mọi thứ đều có giá."
+   }
+  ]
+ },
+ {
+  "columnNumber": 11,
+  "era": "Modern era",
+  "techCost": 3100,
+  "buildingCost": 500,
+  "wonderCost": 1060,
+  "techs": [
+   {
+    "name": "Enkephalin Extraction",
+    "row": 11,
+    "prerequisites": [
+     "Electricity"
+    ],
+    "quote": "Năng lượng chiết ra từ nỗi đau con người."
+   }
+  ]
+ },
+ {
+  "columnNumber": 12,
+  "era": "Modern era",
+  "techCost": 4100,
+  "buildingCost": 500,
+  "wonderCost": 1250,
+  "techs": [
+   {
+    "name": "Abnormality Research",
+    "row": 11,
+    "prerequisites": [
+     "Enkephalin Extraction",
+     "Biology"
+    ],
+    "quote": "Quản lý, nghiên cứu, thu phục."
+   }
+  ]
+ },
+ {
+  "columnNumber": 13,
+  "era": "Atomic era",
+  "techCost": 5100,
+  "buildingCost": 500,
+  "wonderCost": 1250,
+  "techs": [
+   {
+    "name": "E.G.O. Extraction",
+    "row": 11,
+    "prerequisites": [
+     "Abnormality Research",
+     "Rifling"
+    ],
+    "quote": "Vũ khí được rèn từ chính Abnormality."
+   },
+   {
+    "name": "Distortion Theory",
+    "row": 12,
+    "prerequisites": [
+     "Abnormality Research"
+    ],
+    "quote": "Khi tâm trí vỡ thành mảnh."
+   }
+  ]
+ },
+ {
+  "columnNumber": 14,
+  "era": "Atomic era",
+  "techCost": 6400,
+  "buildingCost": 500,
+  "wonderCost": 1250,
+  "techs": [
+   {
+    "name": "Wing Technology",
+    "row": 11,
+    "prerequisites": [
+     "E.G.O. Extraction"
+    ],
+    "quote": "Trái tim của Thành Phố."
+   }
+  ]
+ }
+]

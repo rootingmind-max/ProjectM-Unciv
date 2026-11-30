@@ -1,0 +1,127 @@
+[
+ {
+  "name": "Enkephalin Containment Unit",
+  "cost": 120,
+  "science": 3,
+  "production": 2,
+  "requiredTech": "Enkephalin Extraction",
+  "uniqueTo": "L Corp",
+  "maintenance": 1,
+  "uniques": []
+ },
+ {
+  "name": "Experiment Zone",
+  "cost": 180,
+  "science": 4,
+  "culture": 2,
+  "requiredTech": "Abnormality Research",
+  "requiredBuilding": "Enkephalin Containment Unit",
+  "uniqueTo": "L Corp",
+  "requiredResource": "Abnormality Ore",
+  "maintenance": 2,
+  "uniques": [
+   "[+10 Food, +10 Production] [in this city]"
+  ]
+ },
+ {
+  "name": "Hare Workshop",
+  "cost": 100,
+  "science": 2,
+  "uniqueTo": "R Corp",
+  "requiredTech": "Gunpowder",
+  "maintenance": 1,
+  "uniques": [
+   "[+25]% Production when constructing [Military] units [in this city]"
+  ]
+ },
+ {
+  "name": "K Corp Experiment Lab",
+  "cost": 150,
+  "requiredTech": "Abnormality Research",
+  "uniqueTo": "K Corp",
+  "maintenance": 2,
+  "uniques": [
+   "All newly-trained [Military] units [in this city] receive the [Bug Experiment] promotion"
+  ]
+ },
+ {
+  "name": "Ring Studio",
+  "cost": 120,
+  "culture": 4,
+  "requiredTech": "Education",
+  "uniqueTo": "The Ring",
+  "maintenance": 1,
+  "uniques": []
+ },
+ {
+  "name": "Liaison Station",
+  "cost": 100,
+  "gold": 3,
+  "culture": 1,
+  "requiredTech": "Currency",
+  "uniqueTo": "The Pinky",
+  "maintenance": 1,
+  "uniques": [
+   "[+1] Sight <for [Military] units>"
+  ]
+ },
+ {
+  "name": "Archive Hall",
+  "cost": 140,
+  "culture": 4,
+  "science": 2,
+  "requiredTech": "Archival Science",
+  "uniqueTo": "The Library",
+  "maintenance": 2,
+  "uniques": []
+ },
+ {
+  "name": "Fixer Contract Office",
+  "cost": 120,
+  "gold": 4,
+  "requiredTech": "Fixer Contracts",
+  "maintenance": 1,
+  "uniques": []
+ },
+ {
+  "name": "Singularity: Mirror Worlds",
+  "isWonder": true,
+  "cost": 400,
+  "requiredTech": "Education",
+  "uniques": [
+   "[+25]% [Culture] [in all cities]"
+  ],
+  "quote": "Một điểm kỳ dị của Thành Phố."
+ },
+ {
+  "name": "Singularity: Cogito Engine",
+  "isWonder": true,
+  "cost": 400,
+  "requiredTech": "Electricity",
+  "uniques": [
+   "[+25]% [Science] [in all cities]"
+  ],
+  "quote": "Một điểm kỳ dị của Thành Phố."
+ },
+ {
+  "name": "Singularity: Golden Bough Grove",
+  "isWonder": true,
+  "cost": 400,
+  "requiredTech": "Enkephalin Extraction",
+  "uniques": [
+   "Gain [100] [Gold] <upon constructing [Fixer Contract Office]>",
+   "[+3 Food] [in all cities]"
+  ],
+  "quote": "Một điểm kỳ dị của Thành Phố."
+ },
+ {
+  "name": "Singularity: Nest Colossus",
+  "isWonder": true,
+  "cost": 400,
+  "requiredTech": "Wing Technology",
+  "uniques": [
+   "[+15]% Strength <for [Military] units> <when defending>"
+  ],
+  "quote": "Một điểm kỳ dị của Thành Phố."
+ }
+]

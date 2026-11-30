@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Bug Experiment",
+  "uniques": [
+   "[+20]% Strength"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Thí nghiệm K Corp: tỉ lệ bình quân 10% biến thành Người Bọ (+200%) ≈ +20%."
+   }
+  ]
+ },
+ {
+  "name": "Abnormality Suppression",
+  "uniques": [
+   "Gain [10] [Gold] <upon defeating a [Wild Abnormality] unit>",
+   "Gain [10] [Culture] <upon defeating a [Wild Abnormality] unit>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "L Corp: hạ Wild Abnormality nhận 10 Gold và 10 Culture."
+   }
+  ]
+ },
+ {
+  "name": "Art of the Kill",
+  "uniques": [
+   "Gain [30] [Gold] <upon defeating a [Military] unit>",
+   "Gain [30] [Culture] <upon defeating a [Military] unit>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "The Ring: hạ một đơn vị quân sự nhận 30 Gold và 30 Culture."
+   }
+  ]
+ }
+]

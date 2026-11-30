@@ -1,0 +1,666 @@
+[
+ {
+  "name": "L Corp",
+  "leaderName": "Angela",
+  "outerColor": [
+   0,
+   90,
+   160
+  ],
+  "innerColor": [
+   255,
+   255,
+   255
+  ],
+  "uniqueName": "Enkephalin Extraction Project",
+  "uniques": [
+   "[+2 Production] from [Enkephalin] tiles [in all cities]",
+   "[+10]% [Science] [in all cities]",
+   "All newly-trained [Military] units [in all cities] receive the [Abnormality Suppression] promotion"
+  ],
+  "cities": [
+   "Facility Zero",
+   "Nest Sector A",
+   "Sephirah Hall",
+   "Containment Block",
+   "Control Team",
+   "Training Team",
+   "Welfare Team",
+   "Disciplinary Team"
+  ],
+  "introduction": "Chào mừng đến với L Corp, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "R Corp",
+  "leaderName": "Rabbit Commander",
+  "outerColor": [
+   200,
+   40,
+   40
+  ],
+  "innerColor": [
+   255,
+   230,
+   230
+  ],
+  "uniqueName": "Rabbit Protocol",
+  "uniques": [
+   "[+50]% Production when constructing [Military] units [in all cities]",
+   "New [Military] units start with [10] XP [in all cities]"
+  ],
+  "cities": [
+   "Rabbit Base",
+   "Prey Hunt",
+   "Reindeer Camp",
+   "Hare Fortress",
+   "Stronghold R-4"
+  ],
+  "introduction": "Chào mừng đến với R Corp, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "W Corp",
+  "leaderName": "Wing Courier",
+  "outerColor": [
+   240,
+   200,
+   60
+  ],
+  "innerColor": [
+   40,
+   40,
+   40
+  ],
+  "uniqueName": "Warp Train",
+  "uniques": [
+   "[+1] Movement <for [Military] units>",
+   "[+2 Gold] [in all cities]",
+   "[+25]% [Gold] [in all cities] <during a Golden Age>"
+  ],
+  "cities": [
+   "Warp Hub",
+   "Train Station",
+   "Cargo Yard",
+   "Waypoint Nine",
+   "Express Terminal"
+  ],
+  "introduction": "Chào mừng đến với W Corp, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "K Corp",
+  "leaderName": "Kromer",
+  "outerColor": [
+   70,
+   160,
+   70
+  ],
+  "innerColor": [
+   240,
+   255,
+   240
+  ],
+  "uniqueName": "Kromer Regeneration",
+  "uniques": [
+   "[+15] HP when healing <for [Military] units>",
+   "[+10]% Strength <for [Military] units> <when defending>"
+  ],
+  "cities": [
+   "Kromer Tower",
+   "Cell Block",
+   "Regeneration Ward",
+   "Clinic K",
+   "Bug Nest"
+  ],
+  "introduction": "Chào mừng đến với K Corp, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "T Corp",
+  "leaderName": "Time Broker",
+  "outerColor": [
+   120,
+   90,
+   200
+  ],
+  "innerColor": [
+   255,
+   255,
+   200
+  ],
+  "uniqueName": "Time Dilation",
+  "uniques": [
+   "[+100]% Golden Age length",
+   "[+100]% [Production] [in all cities] <during a Golden Age>",
+   "[+50]% [Gold] [in all cities] <during a Golden Age>"
+  ],
+  "cities": [
+   "Chronos",
+   "Hourglass",
+   "Time Vault",
+   "Dial Sector",
+   "Eternal Moment"
+  ],
+  "introduction": "Chào mừng đến với T Corp, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "N Corp",
+  "leaderName": "Hammer Prophet",
+  "outerColor": [
+   90,
+   90,
+   90
+  ],
+  "innerColor": [
+   255,
+   150,
+   150
+  ],
+  "uniqueName": "Nail and Hammer",
+  "uniques": [
+   "Gain [100] [Faith] <upon conquering a city>",
+   "Gain a free [Temple] [in this city] <upon conquering a city>",
+   "[+10 Food, +10 Production] [in cities following our religion]",
+   "[+15]% Strength <for [Military] units> <vs cities>"
+  ],
+  "cities": [
+   "Holy Nail",
+   "Hammer Cathedral",
+   "Mallet Chapel",
+   "Vow Sanctum",
+   "Zealot Keep"
+  ],
+  "introduction": "Chào mừng đến với N Corp, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "The Library",
+  "leaderName": "Librarian Angela",
+  "outerColor": [
+   120,
+   50,
+   20
+  ],
+  "innerColor": [
+   255,
+   225,
+   170
+  ],
+  "uniqueName": "Books of Ruina",
+  "uniques": [
+   "[+3 Culture] [in all cities]",
+   "[+25]% Great Person generation [in all cities]",
+   "[+25]% Strength <for [Military] units> <vs cities>"
+  ],
+  "cities": [
+   "Backstreet Library",
+   "Invitation Hall",
+   "Floor of Language",
+   "Floor of History",
+   "Floor of Technological Sciences"
+  ],
+  "introduction": "Chào mừng đến với The Library, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "The Thumb",
+  "leaderName": "Thumb Boss",
+  "outerColor": [
+   20,
+   20,
+   20
+  ],
+  "innerColor": [
+   220,
+   30,
+   30
+  ],
+  "uniqueName": "Thumb Discipline",
+  "uniques": [
+   "[+15]% Strength <for [Military] units> <when adjacent to a [Military] unit>"
+  ],
+  "cities": [
+   "Thumb East",
+   "Thumb South",
+   "Thumb North",
+   "Thumb West",
+   "Soldato Barracks"
+  ],
+  "introduction": "Chào mừng đến với The Thumb, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "The Index",
+  "leaderName": "Index Proxy",
+  "outerColor": [
+   60,
+   60,
+   60
+  ],
+  "innerColor": [
+   200,
+   160,
+   255
+  ],
+  "uniqueName": "Index Missions",
+  "uniques": [
+   "[+1 Faith] [in all cities]",
+   "Gain [50] [Faith] <upon discovering [Biology] technology> <Suppress warning [*does not fit parameter type techFilter*]>",
+   "Gain [100] [Gold] <upon discovering [Electricity] technology> <Suppress warning [*does not fit parameter type techFilter*]>"
+  ],
+  "cities": [
+   "Index HQ",
+   "Sealed Hall",
+   "Proxy Office",
+   "Cipher Ward",
+   "Whisper Lane"
+  ],
+  "introduction": "Chào mừng đến với The Index, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "The Middle",
+  "leaderName": "Middle Veteran",
+  "outerColor": [
+   110,
+   110,
+   110
+  ],
+  "innerColor": [
+   255,
+   255,
+   255
+  ],
+  "uniqueName": "Retaliation",
+  "uniques": [
+   "[+25]% Strength <for [Military] units> <when fighting in [Friendly Land] tiles>",
+   "New [Military] units start with [15] XP [in all cities]"
+  ],
+  "cities": [
+   "Middle Gate",
+   "Retribution Hill",
+   "Home Ground",
+   "Wall of Spite",
+   "Last Stand"
+  ],
+  "introduction": "Chào mừng đến với The Middle, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "The Ring",
+  "leaderName": "Ring Painter",
+  "outerColor": [
+   219,
+   114,
+   152
+  ],
+  "innerColor": [
+   255,
+   255,
+   255
+  ],
+  "uniqueName": "Art of the Kill",
+  "uniques": [
+   "All newly-trained [Military] units [in all cities] receive the [Art of the Kill] promotion"
+  ],
+  "cities": [
+   "Ring Atelier",
+   "Canvas Street",
+   "Brush Alley",
+   "Pigment Row",
+   "Gallery of Spoils"
+  ],
+  "introduction": "Chào mừng đến với The Ring, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "The Pinky",
+  "leaderName": "Pinky Liaison",
+  "outerColor": [
+   29,
+   162,
+   162
+  ],
+  "innerColor": [
+   255,
+   255,
+   255
+  ],
+  "uniqueName": "Allied Strength",
+  "uniques": [
+   "[+10]% Strength <for [Military] units> <when fighting in [Foreign Land] tiles>",
+   "Resting point for Influence with City-States is increased by [20]",
+   "[-33]% City-State Influence degradation",
+   "[+1] Sight <for [Military] units>"
+  ],
+  "cities": [
+   "Pinky Relay",
+   "Dispatch Corner",
+   "Courier Row",
+   "Signal Tower",
+   "Outer Watch"
+  ],
+  "introduction": "Chào mừng đến với The Pinky, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "Limbus Company",
+  "leaderName": "Dante",
+  "outerColor": [
+   200,
+   170,
+   40
+  ],
+  "innerColor": [
+   20,
+   20,
+   20
+  ],
+  "uniqueName": "Twelve Sinners",
+  "uniques": [
+   "[+10]% Strength <for [Military] units>",
+   "Gain [20] [Faith] <upon conquering a city>"
+  ],
+  "cities": [
+   "Limbus Bus",
+   "Sinner Depot",
+   "Mephistopheles",
+   "Canto I",
+   "Canto II",
+   "Canto III"
+  ],
+  "introduction": "Chào mừng đến với Limbus Company, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?"
+ },
+ {
+  "name": "Hana Association",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Hana Association Office"
+  ],
+  "introduction": "Chào mừng đến với Hana Association, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Cultured",
+  "leaderName": "Office Head"
+ },
+ {
+  "name": "Zwei Association",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Zwei Association Office"
+  ],
+  "introduction": "Chào mừng đến với Zwei Association, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Militaristic",
+  "leaderName": "Office Head"
+ },
+ {
+  "name": "Liu Association",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Liu Association Office"
+  ],
+  "introduction": "Chào mừng đến với Liu Association, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Mercantile",
+  "leaderName": "Office Head"
+ },
+ {
+  "name": "Seven Association",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Seven Association Office"
+  ],
+  "introduction": "Chào mừng đến với Seven Association, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Militaristic",
+  "leaderName": "Office Head"
+ },
+ {
+  "name": "Cinq Association",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Cinq Association Office"
+  ],
+  "introduction": "Chào mừng đến với Cinq Association, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Cultured",
+  "leaderName": "Office Head"
+ },
+ {
+  "name": "Shi Association",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Shi Association Office"
+  ],
+  "introduction": "Chào mừng đến với Shi Association, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Maritime",
+  "leaderName": "Office Head"
+ },
+ {
+  "name": "Rosespanner Workshop",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Rosespanner Workshop Office"
+  ],
+  "introduction": "Chào mừng đến với Rosespanner Workshop, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Mercantile",
+  "leaderName": "Office Head"
+ },
+ {
+  "name": "Mook Workshop",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Mook Workshop Office"
+  ],
+  "introduction": "Chào mừng đến với Mook Workshop, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Mercantile",
+  "leaderName": "Office Head"
+ },
+ {
+  "name": "Blade Lineage",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Blade Lineage Office"
+  ],
+  "introduction": "Chào mừng đến với Blade Lineage, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Militaristic",
+  "leaderName": "Office Head"
+ },
+ {
+  "name": "Kurokumo Clan",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "uniqueName": "",
+  "uniques": [],
+  "cities": [
+   "Kurokumo Clan Office"
+  ],
+  "introduction": "Chào mừng đến với Kurokumo Clan, Thành Phố đang chờ.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "cityStateType": "Militaristic",
+  "leaderName": "Office Head"
+ }
+]

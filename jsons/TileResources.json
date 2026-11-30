@@ -1,0 +1,73 @@
+[
+ {
+  "name": "Enkephalin",
+  "resourceType": "Strategic",
+  "terrainsCanBeFoundOn": [
+   "Hill",
+   "Plains"
+  ],
+  "improvement": "Mine",
+  "improvementStats": {
+   "production": 1
+  },
+  "revealedBy": "Electricity",
+  "food": 0,
+  "production": 1,
+  "majorDepositAmount": {
+   "sparse": 2,
+   "default": 4,
+   "abundant": 6
+  },
+  "minorDepositAmount": {
+   "sparse": 1,
+   "default": 2,
+   "abundant": 3
+  }
+ },
+ {
+  "name": "Abnormality Ore",
+  "resourceType": "Strategic",
+  "terrainsCanBeFoundOn": [
+   "Hill",
+   "Tundra"
+  ],
+  "improvement": "Mine",
+  "improvementStats": {
+   "science": 1
+  },
+  "revealedBy": "Enkephalin Extraction",
+  "majorDepositAmount": {
+   "sparse": 2,
+   "default": 4,
+   "abundant": 6
+  },
+  "minorDepositAmount": {
+   "sparse": 1,
+   "default": 2,
+   "abundant": 3
+  }
+ },
+ {
+  "name": "Golden Bough",
+  "resourceType": "Luxury",
+  "terrainsCanBeFoundOn": [
+   "Forest"
+  ],
+  "improvement": "Lumber mill",
+  "gold": 2,
+  "happiness": 4,
+  "uniques": []
+ },
+ {
+  "name": "Light",
+  "resourceType": "Luxury",
+  "terrainsCanBeFoundOn": [
+   "Desert",
+   "Plains"
+  ],
+  "improvement": "Farm",
+  "culture": 1,
+  "happiness": 4,
+  "uniques": []
+ }
+]
